@@ -1,11 +1,20 @@
 # Python & SQL Learning Journey
 
-This repository contains my learning progress and mini projects in Python and SQL.
+This repository documents my learning path in Python and SQL with hands-on practice.
 
-## Topics covered
-- Python basics (functions, lists, dictionaries)
-- SQL basics (SELECT, JOIN, GROUP BY)
-- Python + SQLite mini project
+## Technologies
+- Python
+- SQLite
+- SQL
+- Git & GitHub
+
+## What I practiced
+- Python: functions, lists, dictionaries
+- SQL: SELECT, JOIN, GROUP BY, AVG
+- Python + SQLite integration
 
 ## Mini Project
-- Student Grades Manager (Python + SQLite)
+### Student Grades Manager
+- Stores students and grades in SQLite
+- Calculates average grades using SQL
+- Displays results using Python
